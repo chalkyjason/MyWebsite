@@ -2,55 +2,53 @@
 title: "Privacy Policy"
 project: "turtle-tide"
 type: "privacy-policy"
-lastUpdated: 2026-04-15
+lastUpdated: 2026-11-30
 ---
 
 ## Overview
 
-Turtle Tide ("the App") is developed by Jason Chalky. This privacy policy explains how the App collects, uses, and protects your information.
+Turtle Tide ("the App") is developed by Jason Chalky. This privacy policy explains how the App handles your information. The short version: we do not collect any, and the App has no account, no advertising, no analytics and no in-app purchases.
 
 ## Information We Collect
 
+We do not collect any personal information.
+
 ### Game Data
 
-All game progress — level stars, turtle collection XP, daily challenge streaks, currency balances, settings — is stored locally on your device using iOS UserDefaults. This data never leaves your device.
+Everything the App remembers is stored only on your device. This covers your level progress and stars, your sea creature collection and how far each pet has grown, your chosen companion, pet happiness and habitat decorations, your pearls, coral and food, your lives, your Daily Challenge results and streak, your awards, and your sound, music and haptics settings. None of this leaves your device.
 
-### GameKit / Game Center
+### The Daily Challenge
 
-If you use Game Center features (leaderboards, achievements), Apple handles that data according to [Apple's Privacy Policy](https://www.apple.com/privacy/). The App submits anonymous scores for total stars, daily challenge results, and timed rush scores. Game Center sign-in is optional — the App functions fully without it.
-
-### In-App Purchases
-
-In-app purchases are handled entirely by Apple's StoreKit 2. The App receives confirmation of verified purchases but does not collect, store, or transmit payment information. Apple's [standard privacy terms](https://www.apple.com/legal/internet-services/itunes/) apply.
+Each day's puzzle is worked out on your device from the date. The App does not contact a server to get it.
 
 ### What We Do NOT Collect
 
 - No user accounts or personal identifiers
-- No advertising identifier (IDFA) — the App does not show ads
+- No advertising identifier (IDFA): the App does not show ads
 - No analytics or telemetry
+- No purchases or payment information: nothing in the App is for sale
 - No location data
-- No camera, microphone, or photo library access
+- No camera, microphone or photo library access
 - No contacts or calendar access
-- No server calls of any kind
+- No servers of any kind: the App does not use the internet, and the whole game works in airplane mode
 
 ## Third-Party Services
 
-| Service | Purpose | Privacy Policy |
-|---------|---------|----------------|
-| Apple GameKit | Leaderboards & Achievements (optional) | [Apple Privacy Policy](https://www.apple.com/privacy/) |
-| Apple StoreKit 2 | In-App Purchases | [Apple Privacy Policy](https://www.apple.com/privacy/) |
+The App does not use any third-party services, software development kits or advertising networks.
 
-## Data Retention
+The Privacy Policy and Support links in the App's Settings open this website in your browser. This website is hosted by GitHub Pages, which may log technical details such as your IP address when you visit, as described in the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
-Local game data persists until you delete the App. We do not retain any user data on external servers.
+## Data Retention and Deletion
+
+Game data stays on your device until you erase it. You can erase it at any time in the App under Settings > Reset All Progress, or by deleting the App. We do not hold any user data on external servers, so there is nothing for us to delete on our side.
 
 ## Children's Privacy
 
-Turtle Tide is suitable for players of all ages and does not knowingly collect personal information from anyone, including children under 13.
+Turtle Tide is suitable for players of all ages and does not collect personal information from anyone, including children under 13.
 
 ## Changes to This Policy
 
-We may update this policy from time to time. Changes will be posted on this page with an updated date.
+We may update this policy from time to time, for example if a later version of the App adds optional features such as leaderboards. Changes will be posted on this page with an updated date before any such feature is released.
 
 ## Contact
 

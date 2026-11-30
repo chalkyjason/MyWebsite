@@ -1,46 +1,50 @@
 ---
 title: "Turtle Tide"
 slug: "turtle-tide"
-tagline: "A chibi-illustrated match-3 where gameplay creates melody"
+tagline: "A chibi ocean match-3 where the creatures you match grow into pets with powers"
 status: "coming-soon"
 platform: "iOS"
-techStack: ["SwiftUI", "SpriteKit", "CoreGraphics", "AVAudioEngine", "CoreHaptics", "GameKit", "StoreKit 2"]
+techStack: ["SwiftUI", "SpriteKit", "AVAudioEngine", "CoreHaptics"]
 appStoreUrl: ""
 testFlightUrl: ""
 screenshots:
-  - "screenshot_01.png"
-  - "screenshot_02.png"
-  - "screenshot_03.png"
-  - "screenshot_04.png"
+  - "screenshot_01.jpg"
+  - "screenshot_02.jpg"
+  - "screenshot_03.jpg"
+  - "screenshot_04.jpg"
+  - "screenshot_05.jpg"
+  - "screenshot_06.jpg"
 icon: "icon.png"
 features:
-  - title: "10 Collectible Turtles, 5 Evolution Stages"
-    description: "Classic sea turtles, loggerheads, olive ridleys, and the mystical Violet Turtle. Every species earns XP from matches and evolves through Hatchling → Juvenile → Adult → Elder → Legendary, unlocking passive abilities at Elder stage."
-  - title: "Royal Match–Style Auto-Fire Power-Ups"
-    description: "Match 4 to fire a rocket clear across the full row or column. Match 5 to wipe every tile of that color. Match 6+ to trigger a 5×5 mega-blast. L or T shape drops a bomb AND leaves a Violet Turtle behind for a plus-shape wipe on your next swap."
+  - title: "10 Sea Creatures to Collect and Raise"
+    description: "Sea turtles, a dolphin, an octopus, a seahorse, a pufferfish and more. Each one earns XP when you match it and grows through five stages, from Hatchling to Legendary. Feed them, find their favourite dish, and decorate their habitats."
+  - title: "A Companion at Your Side"
+    description: "From level 5 you bring one pet along as your companion. Matches charge its power, and a tap sets it off: clear whole rows, add moves, break blockers, double your score. Every pet has a different power, and it gets stronger as the pet grows."
+  - title: "Big Matches Go Off at Once"
+    description: "Match four to clear the whole row or column. Match five to sweep every tile of that creature off the board. Six or more sets off a large blast, and an L or T shape drops a bomb and leaves a Violet Turtle behind for a row-and-column wipe."
   - title: "100 Levels Across 5 Ocean Worlds"
-    description: "Hatchling Beach, Open Sea, Ancient Reef, Deep Trench, and Arctic Waters — each with distinct ocean currents that change how tiles fall: down, up, sideways, into whirlpools, or shifting every turn."
-  - title: "Procedural Audio — Matches Become Melody"
-    description: "Every tile type is a pentatonic note. Cascades literally create melody. Each world has its own key signature so you can't play an ugly chord."
-  - title: "Elder Abilities That Actually Matter"
-    description: "Evolve species to Elder and unlock real passives: +5% score, +15% XP, free moves on big matches, ice-and-sand splash damage, random special drops, extra pearls on level complete. Build your roster, build your power."
-  - title: "4 Game Modes + 5 Boss Battles"
-    description: "Adventure, Timed Rush (60s score attack), Endless Zen (no fail state), Daily Challenge (same puzzle worldwide). Plus bosses every 20 levels: Giant Crab, Moray Eel, Kraken, Angler Fish, and the Orca."
+    description: "Hatchling Beach, Open Ocean, Ancient Reef, Deep Trench and Arctic Waters. Each world has its own ocean current that changes how tiles fall, and every level has three star goals shown right at the top of the screen."
+  - title: "4 Game Modes and 5 Boss Battles"
+    description: "Adventure, Timed Rush (a 60-second score attack), Endless Zen (no way to lose) and a Daily Challenge that is the same for everyone. A boss waits every 20 levels: Giant Crab, Moray Eel, Kraken, Angler Fish and the Orca."
+  - title: "Free, Offline and Private"
+    description: "No ads, no in-app purchases, no account and no data collection. Everything is earned by playing, and the whole game works in airplane mode. Available in English and Spanish."
 date: 2026-04-17
 ---
 
-Turtle Tide is a match-3 puzzle game that rewards you for caring about its characters, not just clearing its board. Every match feeds the evolution of the species you matched — hatchlings grow into juveniles, adults, elders, and legendaries. It's the "one more game" hook the genre has been missing, wrapped in hand-drawn chibi illustrations that never look AI-generic.
+Turtle Tide is a match-3 puzzle game about the creatures on the board as much as the board itself. Every match feeds the one you matched: hatchlings grow into juveniles, adults, elders and legendaries, and each of them can come into a level with you as a companion with a power of its own.
 
 ### Why This Game
 
-Most match-3 games ask you to match tiles. Turtle Tide asks you to care *which* tiles you match. Every matching turtle species earns XP that evolves your collection, unlocking abilities that change how the next match plays. Combined with ocean current physics, auto-fire power-ups that land the "wow" moment instantly instead of making you chain twice, and 100 hand-tuned levels, it's match-3 with the retention loop of a roguelike.
+Most match-3 games ask you to match tiles. Turtle Tide asks you to care *which* tiles you match. The creature you match earns XP, grows, and changes how the next level plays, both through the passive ability it unlocks as an Elder and through the power it brings as your companion. Big matches pay off straight away instead of making you chain a second move, so the good moments land when you make them.
 
 ### How It Works
 
-Swipe to swap adjacent creatures. Match 3 of a kind to clear them. Match 4 instantly fires a rocket across the full row or column — no saving specials for later. Match 5 sweeps every tile of that color off the board in a chromatic wave. An L or T shape drops a 3×3 bomb and leaves a glowing Violet Turtle at the intersection — swap it with any neighbor to fire a plus-shape wipe that takes out an entire row AND column at once. Match 6 or more triggers a 5×5 mega-blast with a screen flash.
+Swipe to swap two neighbouring creatures and line up three or more. Match four to clear the full row or column. Match five to clear every tile of that creature. An L or T shape drops a bomb and leaves a glowing Violet Turtle where the lines cross; swap it with any neighbour to wipe out its row and column together. Six or more in a line sets off a much bigger blast.
 
-Ocean currents determine how tiles fall: downward in the shallows, sideways in Open Sea, toward whirlpool centers in Ancient Reef, upward in the Deep Trench, and shifting every single turn in Arctic Waters. Early levels use a smaller tile pool so matches feel dense and satisfying; later worlds widen the roster and tighten the challenge. Every 20 levels a boss appears with its own attack pattern and HP phases.
+Each world has its own ocean current, so tiles do not always fall down: they slide sideways in the Open Ocean, spiral toward whirlpools in the Ancient Reef, rise in the Deep Trench and change direction every turn in Arctic Waters. Every 20th level is a boss fight, with a health bar to wear down and a countdown to the boss's next move.
+
+Between levels there is the Collection. Feed your pets to help them grow, work out which dish each one likes best, pet them, and spend the coral you earn on decorations for their habitats.
 
 ### Privacy-First by Design
 
-Turtle Tide stores all game data on-device. No accounts, no analytics, no tracking, no third-party servers. Optional Game Center leaderboards use anonymous identifiers managed by Apple. In-app purchases go straight through StoreKit 2 — no personal data collected. You can play the entire campaign with airplane mode on.
+Turtle Tide stores all game data on your device. There is no account, no analytics, no tracking, no advertising and nothing to buy. The game never connects to the internet, so you can play the whole thing in airplane mode.

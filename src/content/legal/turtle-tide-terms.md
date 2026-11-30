@@ -2,7 +2,7 @@
 title: "Terms of Service"
 project: "turtle-tide"
 type: "terms"
-lastUpdated: 2026-04-15
+lastUpdated: 2026-11-30
 ---
 
 ## Acceptance of Terms
@@ -15,7 +15,7 @@ The App is licensed, not sold, to you. Jason Chalky grants you a limited, non-ex
 
 ## Intellectual Property
 
-All content in the App — including level designs, turtle artwork, music, sound effects, and code — is the property of Jason Chalky and is protected by copyright law. All visual and audio assets are generated programmatically at runtime.
+All content in the App, including its level designs, artwork, music, sound effects and code, belongs to Jason Chalky and is protected by copyright law.
 
 ## Acceptable Use
 
@@ -24,20 +24,14 @@ You agree not to:
 - Reverse engineer, decompile, or disassemble the App
 - Modify or create derivative works based on the App
 - Use the App for any commercial purpose without written consent
-- Exploit bugs or glitches for unfair advantage in leaderboards
-- Share or resell in-app purchase items
 
-## In-App Purchases
+## In-Game Currencies
 
-The App offers in-app purchases for cosmetic items, currency packs, and optional content (World 4 and World 5). All purchases are final and non-refundable except where required by law. Consumable currency (Pearls, Coral) does not expire and is not transferable between accounts. The App does not contain advertising.
+The App is free and has no advertising and no in-app purchases. Pearls, coral and food are earned only by playing. They have no cash value, cannot be bought, sold or exchanged for real money, and cannot be transferred to another device or person.
 
-## Game Center
+## Game Data
 
-Use of Game Center features is subject to Apple's terms. You agree not to submit falsified scores or otherwise manipulate leaderboards. Leaderboard violations may result in loss of access to Game Center features.
-
-## Daily Challenge Fairness
-
-Daily challenges are deterministically generated from the current date, so every player receives the identical puzzle. Score tampering, time-zone abuse, or other manipulation of daily results is prohibited.
+Your progress is stored only on your device. It is erased if you delete the App or choose Settings > Reset All Progress, and it cannot be recovered afterwards.
 
 ## Disclaimer of Warranties
 

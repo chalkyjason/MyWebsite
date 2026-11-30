@@ -2,7 +2,7 @@
 title: "Support"
 project: "turtle-tide"
 type: "support"
-lastUpdated: 2026-04-15
+lastUpdated: 2026-11-30
 ---
 
 ## Contact
@@ -13,51 +13,70 @@ For bug reports, feature requests, or general questions about Turtle Tide, pleas
 
 ## Frequently Asked Questions
 
-### The game crashes on launch
+### Does Turtle Tide cost anything?
 
-Make sure you are running iOS 17.0 or later. Try deleting and reinstalling the App. Your purchased IAPs can be restored via the Store screen.
-
-### My progress was lost
-
-Game progress is stored locally on your device. If you deleted and reinstalled the App, progress cannot be recovered. A future update will include iCloud sync for cross-device continuity.
-
-### How do evolution stages work?
-
-Each time you match a tile of a given turtle species, that species earns XP. At 100 / 500 / 2,000 / 10,000 XP, the species evolves from Hatchling → Juvenile → Adult → Elder → Legendary. Evolution changes how the tile looks on the board and unlocks passive abilities at Elder and Legendary.
-
-### How does the Daily Challenge work?
-
-A new puzzle is generated deterministically from the current date, so every player worldwide sees the same puzzle on the same day. Complete it to earn pearls and maintain your daily streak. Missing a day resets the streak but preserves your total login count.
-
-### What are Pearls and Coral?
-
-**Pearls** are the soft currency, earned from gameplay — 25–75 per level completion, 100+ per daily challenge, 50 per achievement. **Coral** is the premium currency, purchasable via IAP or earned at 7-day and 30-day streak milestones. Neither currency can buy level completion — no pay-to-win.
+No. Turtle Tide is free. There are no ads and no in-app purchases, and nothing in the game can be bought with real money. Pearls, coral and food are all earned by playing.
 
 ### Can I play offline?
 
-Yes. Turtle Tide is fully playable offline. Only Game Center leaderboards require a network connection.
+Yes. The whole game works without an internet connection, including the Daily Challenge.
 
-### How do I restore purchases on a new device?
+### How do I play?
 
-Tap **Store** from the main menu, scroll to the bottom, and tap **Restore Purchases**. Any non-consumable purchases (Remove Ads, World 4, World 5) will be restored. Consumable currency purchases (pearls, coral) are tied to the original device.
+Swap two neighbouring tiles to line up three or more of the same sea creature. Bigger matches do more: four in a line clears the whole row or column, five in a line clears every tile of that creature, and six or more sets off a large blast. An L or T shape sets off a smaller blast. The biggest matches also leave a Violet Turtle behind: swap it with any neighbour to clear its row and column.
+
+### How do stars work?
+
+Every level has three goals, shown at the top of the screen. Each goal you meet earns a star. Meeting the first goal before you run out of moves clears the level, and stars unlock the next world.
+
+### I ran out of lives. What now?
+
+Failing an Adventure level costs one of your five lives. A life comes back every 30 minutes, and you can refill them all on the world map for 100 pearls. Daily Challenge, Timed Rush and Endless Zen never cost a life, so you can keep playing those while you wait.
+
+### What are pearls, coral and food for?
+
+- **Pearls** are earned by clearing levels. They pay for a life refill, or for five extra moves when a level is about to be lost.
+- **Coral** is earned by clearing a level with three stars, by growing your pets and by reaching pet milestones. It buys decorations for your pets' habitats.
+- **Food** is earned with every star and from pet milestones. Feeding a pet gives it XP and makes it happier.
+
+### How do pets grow?
+
+Each time you match a sea creature you have unlocked, it earns XP. At 100, 500, 2,000 and 10,000 XP it grows from Hatchling to Juvenile, Adult, Elder and Legendary. Feeding and petting it earns XP too. Every pet has a favourite dish to discover, and a happier pet earns XP faster.
+
+### What does a companion do?
+
+From level 5 you bring one pet into each level as your companion. Matches charge its power, and when it is ready you tap it to use it: clearing rows, adding moves, breaking blockers and so on, depending on the pet. The power gets stronger as the pet grows. Choose your companion on the world map, or from a pet's page in the Collection.
+
+### How does the Daily Challenge work?
+
+Each day's puzzle is worked out from the date, so it is the same for everyone that day. Completing it earns pearls and keeps your daily streak going.
+
+### The game is in the wrong language
+
+Turtle Tide is available in English and Spanish and follows the language your iPhone is set to. If Spanish is one of your iPhone's preferred languages, you can also choose the language for this app alone in the iPhone's Settings app, on the Turtle Tide page.
+
+### My progress was lost
+
+Progress is stored only on your device. Deleting the App, or using Settings > Reset All Progress, erases it and it cannot be recovered.
+
+### The game crashes or will not open
+
+Make sure you are running iOS 17.0 or later, then restart your iPhone. If it still happens, please email us with the details below.
 
 ### How do I report a bug?
 
 Email support@jasonchalky.com with:
 
 1. Your device model and iOS version
-2. A description of what happened
-3. Steps to reproduce the issue
+2. The version of the game, shown in the App under Settings > About
+3. A description of what happened
+4. Steps to reproduce the issue, if you can
 
 ## Data Deletion
 
-Turtle Tide stores all game data locally on your device. To delete all data associated with the App:
+Turtle Tide stores all game data on your device and nowhere else. To erase it, either:
 
-1. Open **Settings** on your iOS device
-2. Go to **General** > **iPhone Storage**
-3. Find and tap **Turtle Tide**
-4. Tap **Delete App**
+- open the App and choose **Settings > Reset All Progress**, or
+- delete the App from your iPhone.
 
-This removes all locally stored game data including progress, collection, streaks, and settings. No data is stored on external servers, so no additional deletion request is needed.
-
-If you have used Game Center features, you can manage that data through your Apple ID settings.
+No data is stored on external servers, so no additional deletion request is needed.
