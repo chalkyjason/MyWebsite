@@ -1,13 +1,13 @@
 ---
 title: "Support"
-project: "field-goal"
+project: "ice-the-kicker"
 type: "support"
 lastUpdated: 2026-11-30
 ---
 
 ## Contact
 
-For bug reports, feature requests, or general questions about Field Goal, please reach out:
+For bug reports, feature requests, or general questions about Ice the Kicker, please reach out:
 
 - **Email:** support@jasonchalky.com
 
@@ -67,11 +67,11 @@ Email support@jasonchalky.com with:
 
 ## Data Deletion
 
-Field Goal stores all game data on your device. To delete all data associated with the App:
+Ice the Kicker stores all game data on your device. To delete all data associated with the App:
 
 1. Open **Settings** on your iOS device
 2. Go to **General** > **iPhone Storage**
-3. Find and tap **Field Goal**
+3. Find and tap **Ice the Kicker**
 4. Tap **Delete App**
 
 This removes all stored game data including settings, records, career totals and Daily Kick results. No data is stored on our servers, so no further deletion request is needed.

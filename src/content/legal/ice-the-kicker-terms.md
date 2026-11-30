@@ -1,13 +1,13 @@
 ---
 title: "Terms of Service"
-project: "field-goal"
+project: "ice-the-kicker"
 type: "terms"
 lastUpdated: 2026-11-30
 ---
 
 ## Acceptance of Terms
 
-By downloading, installing, or using Field Goal ("the App"), you agree to these Terms of Service.
+By downloading, installing, or using Ice the Kicker ("the App"), you agree to these Terms of Service.
 
 ## License
 

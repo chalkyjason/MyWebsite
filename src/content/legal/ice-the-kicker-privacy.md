@@ -1,13 +1,13 @@
 ---
 title: "Privacy Policy"
-project: "field-goal"
+project: "ice-the-kicker"
 type: "privacy-policy"
 lastUpdated: 2026-11-30
 ---
 
 ## Overview
 
-Field Goal ("the App") is developed by Jason Chalky. This privacy policy explains how the App handles your information. The short version: we do not collect any, and the App has no account, no advertising and no analytics.
+Ice the Kicker ("the App") is developed by Jason Chalky. This privacy policy explains how the App handles your information. The short version: we do not collect any, and the App has no account, no advertising and no analytics.
 
 ## Information We Collect
 
@@ -52,7 +52,7 @@ Game data stays on your device until you delete the App. We do not hold any user
 
 ## Children's Privacy
 
-Field Goal is suitable for players of all ages and does not knowingly collect personal information from anyone, including children under 13.
+Ice the Kicker is suitable for players of all ages and does not knowingly collect personal information from anyone, including children under 13.
 
 ## Changes to This Policy
 
@@ -60,4 +60,4 @@ We may update this policy from time to time. Changes will be posted on this page
 
 ## Contact
 
-If you have questions about this privacy policy, please contact us through the [support page](/MyWebsite/projects/field-goal/support) or email support@jasonchalky.com.
+If you have questions about this privacy policy, please contact us through the [support page](/MyWebsite/projects/ice-the-kicker/support) or email support@jasonchalky.com.
