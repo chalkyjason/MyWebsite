@@ -8,7 +8,9 @@ const projects = defineCollection({
     title: z.string(),
     slug: z.string(),
     tagline: z.string(),
-    status: z.enum(['live', 'testflight', 'coming-soon']),
+    status: z.enum(['live', 'in-review', 'testflight', 'coming-soon']),
+    // Lower comes first on the home and projects pages: published apps, then the closest to done.
+    order: z.number().default(100),
     platform: z.string(),
     techStack: z.array(z.string()),
     appStoreUrl: z.string().optional(),

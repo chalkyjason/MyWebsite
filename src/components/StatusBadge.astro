@@ -1,12 +1,13 @@
 ---
 interface Props {
-  status: 'live' | 'testflight' | 'coming-soon';
+  status: 'live' | 'in-review' | 'testflight' | 'coming-soon';
 }
 
 const { status } = Astro.props;
 
 const config = {
   live: { label: 'LIVE', class: 'bg-accent/20 text-accent' },
+  'in-review': { label: 'IN REVIEW', class: 'bg-warning/20 text-warning' },
   testflight: { label: 'TESTFLIGHT', class: 'bg-warning/20 text-warning' },
   'coming-soon': { label: 'COMING SOON', class: 'bg-text-muted/20 text-text-muted' },
 };

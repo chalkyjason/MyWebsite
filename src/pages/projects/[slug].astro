@@ -66,6 +66,11 @@ const base = import.meta.env.BASE_URL;
         Download on App Store
       </a>
     )}
+    {project.data.status === 'in-review' && (
+      <span class="bg-warning/10 text-warning border border-warning/30 px-5 py-2 rounded-lg text-sm">
+        In App Store Review
+      </span>
+    )}
     {project.data.status === 'testflight' && project.data.testFlightUrl && (
       <a href={project.data.testFlightUrl} class="bg-accent-dim text-accent border border-accent/30 px-5 py-2 rounded-lg text-sm hover:bg-accent/20 transition-all" target="_blank" rel="noopener noreferrer">
         Join TestFlight
