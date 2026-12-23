@@ -7,7 +7,7 @@ lastUpdated: 2026-12-23
 
 ## Acceptance of Terms
 
-By downloading, installing, or using Glow Rush ("the App"), you agree to these Terms of Service.
+By downloading, installing, or using Glow Gates ("the App"), you agree to these Terms of Service.
 
 ## License
 

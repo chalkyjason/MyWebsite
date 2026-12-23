@@ -7,7 +7,7 @@ lastUpdated: 2026-12-23
 
 ## Overview
 
-Glow Rush ("the App") is developed by Jason Chalky. This policy explains what the App does with your information.
+Glow Gates ("the App") is developed by Jason Chalky. This policy explains what the App does with your information.
 
 ## Information We Collect
 
