@@ -31,7 +31,7 @@ Best scores for each mode and the music switch are stored locally on your device
 
 ## Third-Party Services
 
-None. RadRush does not integrate any third-party services. All sprites, backdrops, and audio are generated procedurally on-device using Apple's built-in frameworks (SpriteKit, UIKit, AVFoundation).
+None. RadRush does not integrate any third-party services. The car pictures are part of the App. The road, backdrops and audio are generated on your device using Apple's built-in frameworks (SpriteKit, UIKit, AVFoundation).
 
 ## Data Retention
 

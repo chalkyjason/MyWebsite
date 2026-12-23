@@ -2,7 +2,7 @@
 title: "Terms of Service"
 project: "radrush"
 type: "terms"
-lastUpdated: 2026-04-20
+lastUpdated: 2026-12-23
 ---
 
 ## Acceptance of Terms
@@ -15,7 +15,7 @@ The App is licensed, not sold, to you. Jason Chalky grants you a limited, non-ex
 
 ## Intellectual Property
 
-All content in the App — including track layouts, sprite artwork, palettes, audio synthesis parameters, and code — is the property of Jason Chalky and is protected by copyright law. All visual and audio assets are generated programmatically at runtime.
+All content in the App — including track layouts, sprite artwork, palettes, audio synthesis parameters, and code — is the property of Jason Chalky and is protected by copyright law. The car pictures are included in the App. The other visuals and the audio are generated as you play.
 
 ## Acceptable Use
 
