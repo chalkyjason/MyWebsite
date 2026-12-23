@@ -2,7 +2,7 @@
 title: "Privacy Policy"
 project: "radrush"
 type: "privacy-policy"
-lastUpdated: 2026-04-20
+lastUpdated: 2026-12-23
 ---
 
 ## Overview
@@ -17,7 +17,7 @@ RadRush does not collect any personal information. The App has no user accounts,
 
 ### Game Data
 
-Best scores per mode, best Endless distance, and a single music-enabled toggle are stored locally on your device using iOS UserDefaults. This data never leaves your device and is not synced to any server.
+Best scores for each mode and the music switch are stored locally on your device using iOS UserDefaults. This data never leaves your device and is not synced to any server.
 
 ### What We Do NOT Collect
 

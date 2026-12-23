@@ -2,7 +2,7 @@
 title: "Support"
 project: "radrush"
 type: "support"
-lastUpdated: 2026-04-20
+lastUpdated: 2026-12-23
 ---
 
 ## Contact
@@ -27,8 +27,8 @@ Put one thumb anywhere on the screen and drag it left or right to bank the car i
 
 ### What's the difference between the modes?
 
-- **Neon Bay** and **Desert Drift** are arcade-style timed runs. You start with 60 seconds and earn more time by hitting checkpoints. The run ends when the timer hits zero.
-- **Endless Runner** has no timer. It generates fresh track forever and ends only when you crash. Your best distance is tracked per session.
+- **Neon Bay** and **Desert Drift** are arcade-style timed runs. You start with 60 seconds and earn more time by hitting checkpoints. Hitting another car stops you for a moment. The run ends at the finish line or when the timer hits zero.
+- **Endless Runner** has no timer. It generates fresh track forever and ends at the first crash. Your best score is kept on your phone.
 
 ### Can I play offline?
 
@@ -38,9 +38,13 @@ Yes. RadRush has no network features at all. It runs identically on and off the 
 
 No. RadRush has no ads, no in-app purchases, and no subscriptions. It's a single free download, and that's the entire product.
 
-### Why is landscape required?
+### How do I pause?
 
-RadRush is designed for landscape, thumb-on-the-side play, and the UI assumes that aspect ratio. Portrait mode isn't supported.
+Tap the round pause button under the top bar. The game also pauses by itself when a call comes in or you leave the App.
+
+### How do I turn the music off?
+
+Tap the music switch on the menu. The engine sound follows your phone's silent switch.
 
 ### How do I report a bug?
 
