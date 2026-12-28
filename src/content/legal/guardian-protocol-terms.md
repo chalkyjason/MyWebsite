@@ -2,7 +2,7 @@
 title: "Terms of Service"
 project: "guardian-protocol"
 type: "terms"
-lastUpdated: 2026-04-14
+lastUpdated: 2026-12-28
 ---
 
 ## Acceptance of Terms
@@ -26,9 +26,9 @@ You agree not to:
 - Use the App for any commercial purpose without written consent
 - Exploit bugs or glitches for unfair advantage in leaderboards
 
-## In-App Advertising
+## Ads and Purchases
 
-The App contains advertisements served by Google AdMob. By using the App, you acknowledge and accept the display of ads.
+The App shows ads from Google AdMob: some only when you choose to watch one, and a full-screen ad after every third mission unless you bought No Ads Between Missions. Optional purchases are made through Apple's App Store, and Apple's terms and refund rules apply to them.
 
 ## Disclaimer of Warranties
 

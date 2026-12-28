@@ -2,7 +2,7 @@
 title: "Terms of Service"
 project: "ice-the-kicker"
 type: "terms"
-lastUpdated: 2026-11-30
+lastUpdated: 2026-12-28
 ---
 
 ## Acceptance of Terms
@@ -29,7 +29,7 @@ You agree not to:
 
 ## In-App Purchase
 
-The App is free to download and offers one in-app purchase, which unlocks the full game. It is bought once and is not a subscription. It can be restored on any device signed in with the Apple Account that bought it. Purchases are processed by Apple; all purchases are final and non-refundable except where required by law or granted by Apple. The App does not contain advertising.
+The App is free to download and offers one in-app purchase, which unlocks the full game. It is bought once and is not a subscription. It can be restored on any device signed in with the Apple Account that bought it. Purchases are processed by Apple; all purchases are final and non-refundable except where required by law or granted by Apple. Until the full game is bought, the App shows ads from Google AdMob; buying the full game turns them off.
 
 ## Game Center
 

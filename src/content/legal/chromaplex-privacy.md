@@ -2,66 +2,60 @@
 title: "Privacy Policy"
 project: "chromaplex"
 type: "privacy-policy"
-lastUpdated: 2026-04-16
+lastUpdated: 2026-12-28
 ---
 
 ## Overview
 
-Chromaplex ("the App") is developed by Jason Chalky. This privacy policy explains how the App collects, uses, and protects your information.
+Chromaplex ("the App") is developed by Jason Chalky. This policy explains what the App does with your information. The short version: we do not collect any ourselves. The App has no accounts and no analytics of its own. It can show ads from Google AdMob, and Google collects some data to do that.
 
-## Information We Collect
+## What Stays on Your Device
 
-### Advertising Data
+Your progress, stars, streaks, lives, hints, daily challenge results, purchases and settings. This is saved on your device only, and the App does not send it to us or anyone else. If your device is backed up, it is part of that backup, under Apple's privacy policy.
 
-The App uses Google AdMob to serve advertisements, including rewarded ads. AdMob may collect:
+To delete it, delete the App.
 
-- Device advertising identifier (IDFA)
-- General location data (IP-based, not precise)
-- Device information (model, OS version)
-- Ad interaction data
+## Ads
 
-The App uses Apple's App Tracking Transparency (ATT) framework to request your consent before tracking. You can change your tracking preference at any time in Settings > Privacy & Security > Tracking.
+Ads are always your choice. One plays only when you press a "Watch Ad" button, in return for a life, a hint, one more guess, or towards opening a difficulty.
 
-### Consent Management
+The ads come from Google AdMob. They are requested as non-personalized and limited to content rated suitable for all ages. To show and measure them, and to prevent fraud, Google's software in the App collects:
 
-The App uses Google's User Messaging Platform (UMP) to manage advertising consent in compliance with GDPR and other regional privacy regulations. You may be presented with a consent dialog on first launch depending on your region.
+- Your approximate location, worked out from your IP address
+- Device identifiers, but not Apple's advertising identifier (IDFA)
+- Which ads you see, and how you use the ads and the App
+- Crash, performance and other diagnostic information
 
-### Ad Attribution
+The App does not track you across other companies' apps and websites, so it never asks for permission to track.
 
-The App participates in SKAdNetwork for anonymous ad attribution. This does not collect personal information.
+In the European Economic Area, the United Kingdom and Switzerland, Google's form asks for your choice before any ad is shown, and you can answer "Do not consent". You can change your answer later with **Privacy Choices** in Settings.
 
-### Game Data
+Google handles this data under [Google's Privacy Policy](https://policies.google.com/privacy) and explains it in [How Google uses information from sites or apps that use its services](https://policies.google.com/technologies/partner-sites). We only see totals, such as how many ads were shown.
 
-Game progress, scores, level completion, daily challenge streaks, and settings are stored locally on your device. This data is not transmitted to any server.
+## Purchases
 
-### GameKit / Game Center
+You can buy unlimited lives, all difficulties, or extra hints. Every level can be played without buying anything. Apple handles every payment. The App learns only which item was bought, restored or refunded, and never sees your payment details.
 
-If you use Game Center features (leaderboards, achievements), Apple handles that data according to [Apple's Privacy Policy](https://www.apple.com/privacy/). The App submits anonymous scores for total stars, longest streak, and levels completed.
+## Game Center
 
-### Push Notifications
+Game Center is optional. If you are signed in to it, the App sends your scores and achievements to Apple, which handles them under [Apple's Privacy Policy](https://www.apple.com/privacy/).
 
-The App may request permission to send push notifications for daily challenge reminders. This is optional and can be disabled in your device settings.
+## Notifications
 
-## Third-Party Services
+If you switch on reminders, the App asks for permission to send notifications about the daily challenge. They are made on your device, and you can switch them off at any time.
 
-| Service | Purpose | Privacy Policy |
-|---------|---------|----------------|
-| Google AdMob | Advertising (including rewarded ads) | [Google Privacy Policy](https://policies.google.com/privacy) |
-| Google UMP | Consent management (GDPR) | [Google Privacy Policy](https://policies.google.com/privacy) |
-| Apple GameKit | Leaderboards & Achievements | [Apple Privacy Policy](https://www.apple.com/privacy/) |
+## What the App Does Not Use
 
-## Data Retention
-
-Local game data persists until you delete the App. We do not retain any user data on external servers.
+It does not use your precise location, camera, microphone, photos, contacts or calendar. We run no servers for it.
 
 ## Children's Privacy
 
-The App does not knowingly collect personal information from children under 13. AdMob is configured to comply with COPPA requirements.
+Chromaplex is suitable for all ages but is not directed at children. We do not knowingly collect personal information from anyone, including children under 13, and the ads are limited to content rated suitable for all ages.
 
 ## Changes to This Policy
 
-We may update this policy from time to time. Changes will be posted on this page with an updated date.
+Changes will be posted on this page with a new date.
 
 ## Contact
 
-If you have questions about this privacy policy, please contact us through the [support page](/MyWebsite/projects/chromaplex/support).
+Use the [support page](/MyWebsite/projects/chromaplex/support) or email support@jasonchalky.com.

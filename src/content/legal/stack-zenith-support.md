@@ -2,7 +2,7 @@
 title: "Support"
 project: "stack-zenith"
 type: "support"
-lastUpdated: 2026-12-23
+lastUpdated: 2026-12-28
 ---
 
 ## Contact
@@ -28,11 +28,15 @@ The App follows your phone's silent switch. Also check that Sound is on under Op
 
 ### Can I play offline?
 
-Yes. The App never uses the network.
+Yes. It goes online only for the store and for the ads you choose to watch.
 
 ### Does it have ads or purchases?
 
-No. It is free, with no ads and nothing to buy.
+It is free. No ad starts by itself: you can choose to watch one for a second Continue, or towards a block theme. A pack with all block themes can be bought, and every theme can also be earned by playing.
+
+### How do I restore a purchase?
+
+Tap Restore Purchases at the end of the Blocks and Store page.
 
 ### I lost my scores
 
@@ -44,4 +48,4 @@ Make sure your iPhone runs iOS 16.0 or later. If it still won't open, email us.
 
 ## Data Deletion
 
-Delete the App from your iPhone. Nothing is stored anywhere else.
+Delete the App from your iPhone. Your game data is stored nowhere else. The optional ads come from Google AdMob, which handles its ad data under [Google's Privacy Policy](https://policies.google.com/privacy).

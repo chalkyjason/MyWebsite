@@ -2,7 +2,7 @@
 title: "Support"
 project: "chromaplex"
 type: "support"
-lastUpdated: 2026-04-23
+lastUpdated: 2026-12-28
 ---
 
 ## Contact
@@ -28,22 +28,26 @@ A new Code Breaker puzzle is generated every day using the same seed for every p
 
 ### What are the four game modes?
 
-- **Code Breaker** — classic Mastermind across six difficulty tiers
+- **Code Breaker** — crack the secret color code across six difficulty tiers
 - **Ball Sort** — sort colored balls into tubes so each tube holds one color
 - **Binary Grid** — fill a grid with red and blue cells following Takuzu rules
 - **Flow Connect** — connect matching colored endpoints with paths that fill every cell
 
 ### How do lives and rewarded ads work?
 
-You start with 5 lives. Each failed attempt costs one life. Lives regenerate automatically at a rate of one every 30 minutes. If you run out, you can optionally watch a short rewarded ad to earn an extra life and keep playing.
+You start with 5 lives. Each failed attempt costs one life. Lives regenerate automatically at a rate of one every 30 minutes. If you run out, you can watch an ad for a life, or buy Unlimited Lives in the Store. Lives are used in Code Breaker only.
 
 ### How do hints work?
 
-Code Breaker offers up to 3 hints per day, powered by Knuth's minimax algorithm. A hint suggests a high-information next guess and explains the reasoning. The hint counter resets at midnight local time.
+Code Breaker offers 3 free hints per day, powered by Knuth's minimax algorithm. A hint suggests a high-information next guess and explains the reasoning. The free hints come back at midnight local time. After them you can watch an ad for a hint, or buy extra hints in the Store.
 
 ### Can I play without ads or Game Center?
 
-Yes. Game Center is entirely optional — all 930 levels are playable without signing in. Ads only appear when you explicitly choose to watch one for an extra life or hint reward.
+Yes. Game Center is entirely optional — all 930 levels are playable without signing in. Ads only play when you choose to watch one.
+
+### How do I restore a purchase?
+
+Open **Store** from the main menu and tap **Restore Purchases**. Extra hints are used up as you play and can't be restored.
 
 ### How do I report a bug?
 
@@ -63,6 +67,6 @@ Chromaplex stores all game data locally on your device. To delete all data assoc
 3. Find and tap **Chromaplex**
 4. Tap **Delete App**
 
-This removes all locally stored game data including progress, streaks, lives, and settings. No data is stored on external servers, so no additional deletion request is needed.
+This removes all locally stored game data including progress, streaks, lives, and settings. The optional ads come from Google AdMob, which handles its ad data under [Google's Privacy Policy](https://policies.google.com/privacy).
 
 If you have used Game Center features, you can manage that data through your Apple ID settings.

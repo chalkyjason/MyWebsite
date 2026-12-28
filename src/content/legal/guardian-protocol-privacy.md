@@ -2,53 +2,56 @@
 title: "Privacy Policy"
 project: "guardian-protocol"
 type: "privacy-policy"
-lastUpdated: 2026-04-14
+lastUpdated: 2026-12-28
 ---
 
 ## Overview
 
-Guardian Protocol ("the App") is developed by Jason Chalky. This privacy policy explains how the App collects, uses, and protects your information.
+Guardian Protocol ("the App") is developed by Jason Chalky. This policy explains what the App does with your information. The short version: we do not collect any ourselves. The App has no accounts and no analytics of its own. It can show ads from Google AdMob, and Google collects some data to do that.
 
-## Information We Collect
+## What Stays on Your Device
 
-### Advertising Data
+Your mission progress, stars, scores, upgrades, display colors, purchases and settings. This is saved on your device only, and the App does not send it to us or anyone else. If your device is backed up, it is part of that backup, under Apple's privacy policy.
 
-The App uses Google AdMob to serve advertisements. AdMob may collect:
+To delete it, delete the App.
 
-- Device advertising identifier (IDFA)
-- General location data (IP-based, not precise)
-- Device information (model, OS version)
-- Ad interaction data
+## Ads
 
-You can opt out of personalized advertising through your iOS device settings under Settings > Privacy & Security > Tracking.
+You can choose to watch an ad for extra budget, for one revive after a defeat, or towards a display color. A full-screen ad can also appear between missions, after every third one. It never appears if you bought No Ads Between Missions.
 
-### Game Data
+The ads come from Google AdMob. They are requested as non-personalized and limited to content rated suitable for all ages. To show and measure them, and to prevent fraud, Google's software in the App collects:
 
-Game progress, scores, and settings are stored locally on your device. This data is not transmitted to any server.
+- Your approximate location, worked out from your IP address
+- Device identifiers, but not Apple's advertising identifier (IDFA)
+- Which ads you see, and how you use the ads and the App
+- Crash, performance and other diagnostic information
 
-### GameKit / Game Center
+The App does not track you across other companies' apps and websites, so it never asks for permission to track.
 
-If you use Game Center features, Apple handles that data according to [Apple's Privacy Policy](https://www.apple.com/privacy/).
+In the European Economic Area, the United Kingdom and Switzerland, Google's form asks for your choice before any ad is shown, and you can answer "Do not consent". You can change your answer later with **Ad Privacy Choices** in Settings or on the Store page.
 
-## Third-Party Services
+Google handles this data under [Google's Privacy Policy](https://policies.google.com/privacy) and explains it in [How Google uses information from sites or apps that use its services](https://policies.google.com/technologies/partner-sites). We only see totals, such as how many ads were shown.
 
-| Service | Purpose | Privacy Policy |
-|---------|---------|----------------|
-| Google AdMob | Advertising | [Google Privacy Policy](https://policies.google.com/privacy) |
-| Apple GameKit | Leaderboards & Achievements | [Apple Privacy Policy](https://www.apple.com/privacy/) |
+## Purchases
 
-## Data Retention
+You can buy all display colors, or switch off the ads between missions. Nothing has to be bought. Apple handles every payment. The App learns only which item was bought, restored or refunded, and never sees your payment details.
 
-Local game data persists until you delete the App. We do not retain any user data on external servers.
+## Game Center
+
+Game Center is optional. If you are signed in to it, the App sends your scores and achievements to Apple, which handles them under [Apple's Privacy Policy](https://www.apple.com/privacy/).
+
+## What the App Does Not Use
+
+It does not use your precise location, camera, microphone, photos, contacts or calendar. We run no servers for it.
 
 ## Children's Privacy
 
-The App does not knowingly collect personal information from children under 13. AdMob is configured to comply with COPPA requirements.
+Guardian Protocol is suitable for all ages but is not directed at children. We do not knowingly collect personal information from anyone, including children under 13, and the ads are limited to content rated suitable for all ages.
 
 ## Changes to This Policy
 
-We may update this policy from time to time. Changes will be posted on this page with an updated date.
+Changes will be posted on this page with a new date.
 
 ## Contact
 
-If you have questions about this privacy policy, please contact us through the [support page](/MyWebsite/projects/guardian-protocol/support).
+Use the [support page](/MyWebsite/projects/guardian-protocol/support) or email support@jasonchalky.com.

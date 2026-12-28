@@ -2,49 +2,52 @@
 title: "Privacy Policy"
 project: "radrush"
 type: "privacy-policy"
-lastUpdated: 2026-12-23
+lastUpdated: 2026-12-28
 ---
 
 ## Overview
 
-RadRush ("the App") is developed by Jason Chalky. This privacy policy explains how the App collects, uses, and protects your information.
+RadRush ("the App") is developed by Jason Chalky. This policy explains what the App does with your information. The short version: we do not collect any ourselves. The App has no accounts and no analytics of its own. It can show ads from Google AdMob, and Google collects some data to do that.
 
-## Information We Collect
+## What Stays on Your Device
 
-**None.**
+Your best scores and times, medals, chosen car, purchases and the music setting. This is saved on your device only, and the App does not send it to us or anyone else. If your device is backed up, it is part of that backup, under Apple's privacy policy.
 
-RadRush does not collect any personal information. The App has no user accounts, no sign-in, no advertising identifier use, no analytics, and no network requests of any kind.
+To delete it, delete the App.
 
-### Game Data
+## Ads
 
-Best scores for each mode and the music switch are stored locally on your device using iOS UserDefaults. This data never leaves your device and is not synced to any server.
+Ads are always your choice. One plays only when you press a button to watch it, towards a locked car or cup.
 
-### What We Do NOT Collect
+The ads come from Google AdMob. They are requested as non-personalized and limited to content rated suitable for all ages. To show and measure them, and to prevent fraud, Google's software in the App collects:
 
-- No user accounts or personal identifiers
-- No advertising identifier (IDFA) — the App does not show ads
-- No analytics or telemetry
-- No location data
-- No camera, microphone, photo library, contacts, or calendar access
-- No server calls of any kind
-- No third-party SDKs
+- Your approximate location, worked out from your IP address
+- Device identifiers, but not Apple's advertising identifier (IDFA)
+- Which ads you see, and how you use the ads and the App
+- Crash, performance and other diagnostic information
 
-## Third-Party Services
+The App does not track you across other companies' apps and websites, so it never asks for permission to track.
 
-None. RadRush does not integrate any third-party services. The car pictures are part of the App. The road, backdrops and audio are generated on your device using Apple's built-in frameworks (SpriteKit, UIKit, AVFoundation).
+In the European Economic Area, the United Kingdom and Switzerland, Google's form asks for your choice before any ad is shown, and you can answer "Do not consent". You can change your answer later with **Ad Privacy Choices** on the Store page.
 
-## Data Retention
+Google handles this data under [Google's Privacy Policy](https://policies.google.com/privacy) and explains it in [How Google uses information from sites or apps that use its services](https://policies.google.com/technologies/partner-sites). We only see totals, such as how many ads were shown.
 
-Local game data persists until you delete the App. We do not retain any user data on external servers because none is ever sent to any server.
+## Purchases
+
+You can buy all cars, all stages, or both together. Nothing has to be bought. Apple handles every payment. The App learns only which item was bought, restored or refunded, and never sees your payment details.
+
+## What the App Does Not Use
+
+It does not use your precise location, camera, microphone, photos, contacts or calendar. We run no servers for it.
 
 ## Children's Privacy
 
-RadRush is suitable for players of all ages and does not knowingly collect personal information from anyone, including children under 13. It does not contain advertising and does not access the network.
+RadRush is suitable for all ages but is not directed at children. We do not knowingly collect personal information from anyone, including children under 13, and the ads are limited to content rated suitable for all ages.
 
 ## Changes to This Policy
 
-We may update this policy from time to time. Changes will be posted on this page with an updated date.
+Changes will be posted on this page with a new date.
 
 ## Contact
 
-If you have questions about this privacy policy, please contact us through the [support page](/MyWebsite/projects/radrush/support) or email support@jasonchalky.com.
+Use the [support page](/MyWebsite/projects/radrush/support) or email support@jasonchalky.com.

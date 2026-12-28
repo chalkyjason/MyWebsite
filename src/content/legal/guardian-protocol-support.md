@@ -2,7 +2,7 @@
 title: "Support"
 project: "guardian-protocol"
 type: "support"
-lastUpdated: 2026-04-14
+lastUpdated: 2026-12-28
 ---
 
 ## Contact
@@ -24,11 +24,11 @@ Game progress is stored locally on your device. If you deleted and reinstalled t
 
 ### How do I restore my in-app purchases?
 
-In-app purchases are tied to your Apple ID and can be restored automatically. Redownload the app and your purchases should be available. If not, contact support.
+Purchases are tied to your Apple Account. Open **Store** from the main menu and tap **Restore Purchases**.
 
 ### How do I disable ads?
 
-Ads help support continued development. You can opt out of personalized ads through Settings > Privacy & Security > Tracking on your device. A future update may offer an ad-free purchase option.
+A full-screen ad can appear after every third mission. **No Ads Between Missions** in the Store switches it off. All other ads play only when you choose to watch one. Ads are never personalized.
 
 ### How do I unlock new defense systems?
 
@@ -51,6 +51,6 @@ Guardian Protocol stores all game data locally on your device. To delete all dat
 3. Find and tap **Guardian Protocol**
 4. Tap **Delete App**
 
-This removes all locally stored game data. No data is stored on external servers, so no additional deletion request is needed.
+This removes all locally stored game data. The ads come from Google AdMob, which handles its ad data under [Google's Privacy Policy](https://policies.google.com/privacy).
 
 If you have used Game Center features, you can manage that data through your Apple ID settings.

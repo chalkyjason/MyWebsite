@@ -2,7 +2,7 @@
 title: "Support"
 project: "swingin-swiggins"
 type: "support"
-lastUpdated: 2026-11-30
+lastUpdated: 2026-12-28
 ---
 
 ## Contact
@@ -39,7 +39,7 @@ Yes. Both have their own switch under **Settings**, along with music and sound e
 
 ### Can I play offline?
 
-Yes. The game never uses the internet.
+Yes. It goes online only for the store and for the ads you choose to watch.
 
 ### My progress was lost
 
@@ -55,11 +55,11 @@ Email support@jasonchalky.com with:
 
 ## Data Deletion
 
-Swingin' Swiggins stores all game data on your device. To delete all data associated with the App:
+Swingin' Swiggins stores your game data on your device. To delete all data associated with the App:
 
 1. Open **Settings** on your iOS device
 2. Go to **General** > **iPhone Storage**
 3. Find and tap **Swingin' Swiggins**
 4. Tap **Delete App**
 
-This removes all stored game data including progress, best runs, gems and settings. No data is stored on external servers, so no further deletion request is needed.
+This removes all stored game data including progress, best runs, gems and settings. The optional ads come from Google AdMob, which handles its ad data under [Google's Privacy Policy](https://policies.google.com/privacy).

@@ -2,7 +2,7 @@
 title: "Terms of Service"
 project: "turtle-tide"
 type: "terms"
-lastUpdated: 2026-11-30
+lastUpdated: 2026-12-28
 ---
 
 ## Acceptance of Terms
@@ -25,9 +25,9 @@ You agree not to:
 - Modify or create derivative works based on the App
 - Use the App for any commercial purpose without written consent
 
-## In-Game Currencies
+## Ads and Purchases
 
-The App is free and has no advertising and no in-app purchases. Pearls, coral and food are earned only by playing. They have no cash value, cannot be bought, sold or exchanged for real money, and cannot be transferred to another device or person.
+The App can show ads from Google AdMob, and only when you choose to watch one. Optional purchases are made through Apple's App Store, and Apple's terms and refund rules apply to them. Pearls, coral and food have no cash value. They cannot be exchanged for money or moved to another device or person.
 
 ## Game Data
 

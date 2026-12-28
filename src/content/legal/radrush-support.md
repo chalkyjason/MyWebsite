@@ -2,7 +2,7 @@
 title: "Support"
 project: "radrush"
 type: "support"
-lastUpdated: 2026-12-23
+lastUpdated: 2026-12-28
 ---
 
 ## Contact
@@ -27,16 +27,20 @@ Put one thumb anywhere on the screen and drag it left or right to bank the car i
 
 ### What's the difference between the modes?
 
-- **Neon Bay** and **Desert Drift** are arcade-style timed runs. You start with 60 seconds and earn more time by hitting checkpoints. Hitting another car stops you for a moment. The run ends at the finish line or when the timer hits zero.
-- **Endless Runner** has no timer. It generates fresh track forever and ends at the first crash. Your best score is kept on your phone.
+- The **six stages** are timed runs, starting with Neon Bay and Desert Drift. You start with 60 seconds and earn more time by hitting checkpoints. Hitting another car stops you for a moment. The run ends at the finish line or when the timer hits zero.
+- **Endless Night** has no timer. The first hit is forgiven and the second ends the run. Your best score is kept on your phone.
 
 ### Can I play offline?
 
-Yes. RadRush has no network features at all. It runs identically on and off the network.
+Yes. It goes online only for the store and for the ads you choose to watch.
 
 ### Does the app have ads or in-app purchases?
 
-No. RadRush has no ads, no in-app purchases, and no subscriptions. It's a single free download, and that's the entire product.
+RadRush is free. No ad starts by itself: you can choose to watch one towards a locked car or cup. All cars and all stages can be bought, and medals open all of it too. There are no subscriptions.
+
+### How do I restore a purchase?
+
+Tap Restore Purchases on the Store page.
 
 ### How do I pause?
 
@@ -51,7 +55,7 @@ Tap the music switch on the menu. The engine sound follows your phone's silent s
 Email support@jasonchalky.com with:
 
 1. Your device model and iOS version
-2. Which mode you were playing (Neon Bay, Desert Drift, or Endless)
+2. Which mode you were playing (which stage, or Endless Night)
 3. A description of what happened
 4. Steps to reproduce the issue
 
@@ -64,4 +68,4 @@ RadRush stores all game data locally on your device. To delete all data associat
 3. Find and tap **RadRush**
 4. Tap **Delete App**
 
-This removes all locally stored game data including high scores and settings. No data is stored on external servers, so no additional deletion request is needed.
+This removes all locally stored game data including high scores and settings. The optional ads come from Google AdMob, which handles its ad data under [Google's Privacy Policy](https://policies.google.com/privacy).

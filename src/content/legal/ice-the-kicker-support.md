@@ -2,7 +2,7 @@
 title: "Support"
 project: "ice-the-kicker"
 type: "support"
-lastUpdated: 2026-11-30
+lastUpdated: 2026-12-28
 ---
 
 ## Contact
@@ -31,7 +31,7 @@ That is the game: one kick a day, the same kick for everyone, scored on how near
 
 ### What does the full game add, and how do I get it back on a new phone?
 
-The full game is one purchase. It opens the rest of the Season, The Gauntlet, Clutch, Head to Head, and three more mini games. To get it back on another device, choose any mode with a padlock, then tap **Restore Purchase** on the page that opens. You need to be signed in with the same Apple Account that bought it.
+The full game is one purchase. It opens the rest of the Season, The Gauntlet, Clutch, Head to Head, and three more mini games. The Gauntlet can also be played free once a day. To get it back on another device, choose any mode with a padlock, then tap **Restore Purchase** on the page that opens. You need to be signed in with the same Apple Account that bought it.
 
 ### How do the leaderboards work?
 

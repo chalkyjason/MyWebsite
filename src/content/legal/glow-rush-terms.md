@@ -2,7 +2,7 @@
 title: "Terms of Service"
 project: "glow-rush"
 type: "terms"
-lastUpdated: 2026-12-23
+lastUpdated: 2026-12-28
 ---
 
 ## Acceptance of Terms
@@ -26,13 +26,13 @@ You agree not to:
 - Use the App for any commercial purpose without written consent
 - Exploit bugs or glitches for unfair advantage
 
-## No Ads, No In-App Purchases
+## Ads and Purchases
 
-The App does not contain advertising and does not offer in-app purchases. If this ever changes in a future version, these terms will be updated before that version ships.
+The App can show ads from Google AdMob, and only when you choose to watch one. Optional purchases are made through Apple's App Store, and Apple's terms and refund rules apply to them. Coins have no cash value and cannot be exchanged for money.
 
-## No Network Features
+## Internet Use
 
-The App does not connect to any server. It does not sync, upload, or download data of any kind. Gameplay is entirely offline.
+The App plays offline. It uses the internet only for the App Store, for ads, and for Google's consent form.
 
 ## Disclaimer of Warranties
 

@@ -2,7 +2,7 @@
 title: "Support"
 project: "turtle-tide"
 type: "support"
-lastUpdated: 2026-11-30
+lastUpdated: 2026-12-28
 ---
 
 ## Contact
@@ -15,11 +15,15 @@ For bug reports, feature requests, or general questions about Turtle Tide, pleas
 
 ### Does Turtle Tide cost anything?
 
-No. Turtle Tide is free. There are no ads and no in-app purchases, and nothing in the game can be bought with real money. Pearls, coral and food are all earned by playing.
+Turtle Tide is free, and the whole game can be finished without paying. No ad starts by itself: you can choose to watch one for extra moves, a life, or towards opening a world. Pearls, coral and a pack that opens every world can be bought, and all of it can also be earned by playing.
 
 ### Can I play offline?
 
-Yes. The whole game works without an internet connection, including the Daily Challenge.
+Yes, including the Daily Challenge. Only the store and the ads you choose to watch need a connection.
+
+### How do I restore a purchase?
+
+Tap Restore Purchases in the Store or in Settings. Pearls and coral are used up as you spend them and can't be restored.
 
 ### How do I play?
 
@@ -74,9 +78,9 @@ Email support@jasonchalky.com with:
 
 ## Data Deletion
 
-Turtle Tide stores all game data on your device and nowhere else. To erase it, either:
+Turtle Tide stores your game data on your device and nowhere else. To erase it, either:
 
 - open the App and choose **Settings > Reset All Progress**, or
 - delete the App from your iPhone.
 
-No data is stored on external servers, so no additional deletion request is needed.
+The optional ads come from Google AdMob, which handles its ad data under [Google's Privacy Policy](https://policies.google.com/privacy).

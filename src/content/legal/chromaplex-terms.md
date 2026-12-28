@@ -2,7 +2,7 @@
 title: "Terms of Service"
 project: "chromaplex"
 type: "terms"
-lastUpdated: 2026-04-16
+lastUpdated: 2026-12-28
 ---
 
 ## Acceptance of Terms
@@ -26,9 +26,9 @@ You agree not to:
 - Use the App for any commercial purpose without written consent
 - Exploit bugs or glitches for unfair advantage in leaderboards
 
-## In-App Advertising
+## Ads and Purchases
 
-The App contains advertisements served by Google AdMob, including rewarded ads. By using the App, you acknowledge and accept the display of ads. You may choose to watch rewarded ads for in-game benefits.
+The App can show ads from Google AdMob, and only when you choose to watch one. Optional purchases are made through Apple's App Store, and Apple's terms and refund rules apply to them. Lives and hints have no cash value.
 
 ## Disclaimer of Warranties
 

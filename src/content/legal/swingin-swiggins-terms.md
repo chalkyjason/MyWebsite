@@ -2,7 +2,7 @@
 title: "Terms of Service"
 project: "swingin-swiggins"
 type: "terms"
-lastUpdated: 2026-11-30
+lastUpdated: 2026-12-28
 ---
 
 ## Acceptance of Terms
@@ -25,9 +25,9 @@ You agree not to:
 - Modify or create derivative works based on the App
 - Use the App for any commercial purpose without written consent
 
-## Purchases and Advertising
+## Ads and Purchases
 
-The current version of the App has nothing for sale and does not contain advertising. Gems are earned by playing and have no cash value.
+The App can show ads from Google AdMob, and only when you choose to watch one. Optional purchases are made through Apple's App Store, and Apple's terms and refund rules apply to them. Gems are earned by playing and have no cash value.
 
 ## Disclaimer of Warranties
 
