@@ -16,6 +16,13 @@ const projects = defineCollection({
     appStoreUrl: z.string().optional(),
     testFlightUrl: z.string().optional(),
     screenshots: z.array(z.string()).default([]),
+    // Gameplay video, shown above the screenshots. Files sit next to them in public/projects/<slug>/.
+    video: z.object({
+      src: z.string(),
+      poster: z.string(),
+      width: z.number(),
+      height: z.number(),
+    }).optional(),
     icon: z.string(),
     features: z.array(z.object({
       title: z.string(),

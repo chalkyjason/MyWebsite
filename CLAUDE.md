@@ -27,6 +27,7 @@ Personal website for Jason Chalky — portfolio, app store legal pages, blog, an
 ## Content Conventions
 
 - Project assets (icons, screenshots) go in `public/projects/<slug>/`
+- A gameplay video is `gameplay.mp4` (H.264, `+faststart`, about 10 MB or less) and `gameplay-poster.jpg` in that folder, plus a `video:` block (`src`, `poster`, `width`, `height`) in the project's frontmatter. The page shows it above the screenshots; portrait and landscape both work
 - Legal docs use `<slug>-privacy.md`, `<slug>-terms.md`, `<slug>-support.md` naming
 - Blog posts use `YYYY-MM-DD-<title>.md` naming
 - Internal links must be prefixed with `import.meta.env.BASE_URL` (resolves to `/MyWebsite/`)
