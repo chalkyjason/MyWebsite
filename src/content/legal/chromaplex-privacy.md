@@ -2,7 +2,7 @@
 title: "Privacy Policy"
 project: "chromaplex"
 type: "privacy-policy"
-lastUpdated: 2026-12-28
+lastUpdated: 2026-12-30
 ---
 
 ## Overview
@@ -19,14 +19,14 @@ To delete it, delete the App.
 
 Ads are always your choice. One plays only when you press a "Watch Ad" button, in return for a life, a hint, one more guess, or towards opening a difficulty.
 
-The ads come from Google AdMob. They are requested as non-personalized and limited to content rated suitable for all ages. To show and measure them, and to prevent fraud, Google's software in the App collects:
+The ads come from Google AdMob. They are limited to content rated suitable for all ages. To show and measure them, and to prevent fraud, Google's software in the App collects:
 
 - Your approximate location, worked out from your IP address
-- Device identifiers, but not Apple's advertising identifier (IDFA)
+- Device identifiers: Apple's advertising identifier (IDFA) only if you allow tracking when the App asks, and otherwise other identifiers
 - Which ads you see, and how you use the ads and the App
 - Crash, performance and other diagnostic information
 
-The App does not track you across other companies' apps and websites, so it never asks for permission to track.
+The first time you open the App, it asks for permission to track you across other companies' apps and websites. No ad software starts before you answer. If you allow it, Google may use your data to show ads that suit you better. If you don't, every ad is requested as non-personalized, and the App works the same. You can change your answer at any time in your device's Settings, under Privacy & Security, Tracking.
 
 In the European Economic Area, the United Kingdom and Switzerland, Google's form asks for your choice before any ad is shown, and you can answer "Do not consent". You can change your answer later with **Privacy Choices** in Settings.
 

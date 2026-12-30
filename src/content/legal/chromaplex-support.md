@@ -2,7 +2,7 @@
 title: "Support"
 project: "chromaplex"
 type: "support"
-lastUpdated: 2026-12-28
+lastUpdated: 2026-12-30
 ---
 
 ## Contact
@@ -39,11 +39,15 @@ You start with 5 lives. Each failed attempt costs one life. Lives regenerate aut
 
 ### How do hints work?
 
-Code Breaker offers 3 free hints per day, powered by Knuth's minimax algorithm. A hint suggests a high-information next guess and explains the reasoning. The free hints come back at midnight local time. After them you can watch an ad for a hint, or buy extra hints in the Store.
+You get 3 free hints per day, for Code Breaker, Binary Grid and Flow Connect together. In Code Breaker, a hint is powered by Knuth's minimax algorithm: it suggests a high-information next guess and explains the reasoning. The free hints come back at midnight local time. After them you can watch an ad for a hint, or buy extra hints in the Store.
 
 ### Can I play without ads or Game Center?
 
 Yes. Game Center is entirely optional — all 930 levels are playable without signing in. Ads only play when you choose to watch one.
+
+### Why does the App ask to track me?
+
+The optional ads come from Google AdMob. If you allow tracking, Google may show ads that suit you better. If you don't, the ads are not personalized, and everything in the App works the same. You can change your answer in your device's Settings, under **Privacy & Security** > **Tracking**.
 
 ### How do I restore a purchase?
 
